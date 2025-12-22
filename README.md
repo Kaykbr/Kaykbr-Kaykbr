@@ -43,7 +43,7 @@ Sou desenvolvedor apaixonado por Inteligência Artificial e Machine Learning, e 
 - Amazon Bedrock, NLP
 
 ### DevOps & Infraestrutura
-- AWS CodePipeline, CodeDeploy, GitHub Actions
+- AWS CodePipeline, CodeDeploy, GitHub 
 - Docker, Kubernetes, Terraform
 - Linux Shell, CloudFormation
 
